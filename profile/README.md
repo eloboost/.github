@@ -1,25 +1,10 @@
-<p align="center">
-  <a href="https://eloboost.gg"><img src="./assets/banner.png" alt="eloboost.gg" width="100%"></a>
-</p>
+<a href="https://eloboost.gg"><img src="./assets/banner.png" alt="eloboost.gg" width="100%"></a>
 
-<h3 align="center">Beyond the grind.</h3>
+**[eloboost.gg](https://eloboost.gg)** is a rank boosting service for **League of Legends** and **Valorant**.
 
-<p align="center">
-  Rank boosting for <b>League of Legends</b> and <b>Valorant</b>: verified boosters, encrypted logins,<br>
-  live order chat and real people on support.
-</p>
+You tell us your current rank and the rank you want. A high-elo booster plays the games for you, or with you in duo. You can follow every game and talk to your booster in the order chat.
 
-<p align="center">
-  <a href="https://eloboost.gg"><img src="https://img.shields.io/badge/Visit-eloboost.gg-F59E0B?style=for-the-badge&labelColor=1A1206" alt="Visit eloboost.gg"></a>
-  <a href="https://discord.gg/ZhyvaxYXN9"><img src="https://img.shields.io/badge/Discord-Join%20us-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
-  <a href="https://www.linkedin.com/company/eloboost-gg/"><img src="https://img.shields.io/badge/LinkedIn-Follow-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
-</p>
-
-<img src="./assets/highlights.svg" alt="LoL and Valorant ranked boosting, verified boosters, encrypted logins, live tracking" width="100%">
-
-<img src="./assets/services.svg" alt="Services: rank boost, placements, win boost, solo or duo, extra options, coaching" width="100%">
-
-### Pick your game
+## Services
 
 | League of Legends | Valorant |
 | --- | --- |
@@ -28,18 +13,19 @@
 | [Placement games](https://eloboost.gg/boosting/league-of-legends/placement-games) | [Placement matches](https://eloboost.gg/boosting/valorant/placement-matches) |
 | [Normal games](https://eloboost.gg/boosting/league-of-legends/normal-games) | [Normal games](https://eloboost.gg/boosting/valorant/normal-games) |
 | [Level boost](https://eloboost.gg/boosting/league-of-legends/level-boost) | [Account leveling](https://eloboost.gg/boosting/valorant/account-leveling) |
-| [Arena](https://eloboost.gg/boosting/league-of-legends/arena-boost) · [Clash](https://eloboost.gg/boosting/league-of-legends/clash-boost) · [Mastery](https://eloboost.gg/boosting/league-of-legends/mastery-boost) | [New season package](https://eloboost.gg/boosting/valorant/new-season-package) |
+| [Arena](https://eloboost.gg/boosting/league-of-legends/arena-boost), [Clash](https://eloboost.gg/boosting/league-of-legends/clash-boost), [Mastery](https://eloboost.gg/boosting/league-of-legends/mastery-boost) | [New season package](https://eloboost.gg/boosting/valorant/new-season-package) |
 
-<img src="./assets/how-it-works.svg" alt="How it works: set your goal, customize, track it live, reach your rank" width="100%">
+## How it works
 
-<img src="./assets/trust.svg" alt="Why eloboost: verified boosters, encrypted logins, live order chat, real support" width="100%">
+1. Choose your game, your current rank and the rank you want.
+2. Pick solo (the booster plays on your account) or duo (you play together).
+3. Add options if you want: choose roles, champions or agents, watch the games on stream, or appear offline.
+4. A booster takes the order. You follow progress and chat with them until the order is done.
 
-### Boost with us
+Your account login is stored encrypted and only your booster can see it.
 
-High-elo player? Apply as a booster on [eloboost.gg](https://eloboost.gg) and take orders in the games you play best.
+## Links
 
-### The gamerarea family
+[Website](https://eloboost.gg) · [Discord](https://discord.gg/ZhyvaxYXN9) · [LinkedIn](https://www.linkedin.com/company/eloboost-gg/) · support@eloboost.gg
 
-eloboost.gg is run by the team behind **[gamerarea.gg](https://gamerarea.gg)** ([GitHub](https://github.com/gamerarea)), a marketplace for game accounts, in-game currency, keys and gift cards.
-
-<p align="center"><sub>eloboost.gg is operated by Digital Gaming Services LLC. Not affiliated with or endorsed by Riot Games.</sub></p>
+eloboost.gg is part of **[gamerarea.gg](https://gamerarea.gg)**, a marketplace for game accounts, currency, keys and gift cards. Coaching is also available there.
